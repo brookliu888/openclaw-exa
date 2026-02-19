@@ -17,5 +17,7 @@
   ],
   "author": "",
   "license": "MIT",
-  "dependencies": {}
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.0"
+  }
 }
