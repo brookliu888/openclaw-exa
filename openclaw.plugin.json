@@ -1,0 +1,49 @@
+{
+  "id": "openclaw-exa",
+  "kind": "tools",
+  "name": "Exa Neural Search",
+  "description": "Neural web search via Exa API. Provides exa_search, exa_find_similar, and exa_get_contents tools for AI-optimized search, similarity discovery, and full content extraction.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "apiKey": {
+        "type": "string",
+        "description": "Exa API key (defaults to EXA_API_KEY env var)"
+      },
+      "numResults": {
+        "type": "number",
+        "description": "Default number of results (1-10). Default: 5"
+      },
+      "searchType": {
+        "type": "string",
+        "enum": ["neural", "keyword", "auto"],
+        "description": "Default search type: neural (semantic), keyword (exact), or auto. Default: auto"
+      },
+      "timeoutSeconds": {
+        "type": "number",
+        "description": "Timeout in seconds for API requests. Default: 30"
+      }
+    }
+  },
+  "uiHints": {
+    "apiKey": {
+      "label": "Exa API Key",
+      "sensitive": true,
+      "placeholder": "your-exa-api-key"
+    },
+    "numResults": {
+      "label": "Default Results Count",
+      "help": "Number of results per search (1-10)."
+    },
+    "searchType": {
+      "label": "Search Type",
+      "help": "neural for semantic similarity, keyword for exact match, auto to let Exa decide."
+    },
+    "timeoutSeconds": {
+      "label": "Timeout (seconds)",
+      "advanced": true
+    }
+  }
+}

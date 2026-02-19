@@ -1,0 +1,21 @@
+{
+  "name": "openclaw-exa",
+  "version": "0.1.0",
+  "description": "Exa neural search plugin for OpenClaw — exposes exa_search, exa_find_similar, and exa_get_contents as agent tools",
+  "main": "index.ts",
+  "openclaw": {
+    "extensions": ["./index.ts"]
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "exa",
+    "search",
+    "neural-search",
+    "web-search",
+    "ai-search"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
